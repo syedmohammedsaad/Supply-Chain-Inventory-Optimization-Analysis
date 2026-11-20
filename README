@@ -1,0 +1,174 @@
+# 📦 Supply Chain & Inventory Optimization Analytics using Excel
+
+## 📌 Project Overview
+
+This project focuses on analyzing supply chain operations, sales performance, inventory levels, supplier performance, warehouse efficiency, and product returns using Microsoft Excel.
+
+The objective is to transform raw operational data into meaningful business insights through data cleaning, Excel formulas, PivotTables, PivotCharts, and an interactive management dashboard.
+
+**Tool Used:** Microsoft Excel 2021  
+**Project Type:** Data Analytics | Supply Chain Analytics | Inventory Optimization  
+**Dataset:** Synthetic / Simulated Dataset
+
+---
+
+## 🎯 Business Problem
+
+Supply chain businesses face several operational challenges:
+
+- Inventory shortages and overstocking.
+- Delayed supplier deliveries.
+- Inefficient warehouse operations.
+- Fluctuating sales performance.
+- Product returns and customer dissatisfaction.
+
+This project aims to identify these challenges and provide data-driven recommendations to improve operational efficiency and inventory management.
+
+---
+
+## 📊 Dataset Description
+
+The project uses a simulated dataset containing eight datasets.
+
+| Dataset | Description |
+|---|---|
+| Products | Product details, categories, pricing and costs |
+| Warehouses | Warehouse information and regions |
+| Suppliers | Supplier details and delivery targets |
+| Customers | Customer segments and locations |
+| Orders | Sales transactions and order details |
+| Inventory | Stock levels, reorder points and inventory value |
+| Shipments | Shipment dates and delivery performance |
+| Returns | Product return dates and reasons |
+
+---
+
+## 🛠️ Tools & Excel Techniques Used
+
+- Microsoft Excel 2021
+- Data Cleaning and Data Preparation
+- XLOOKUP
+- IF and Conditional Logic
+- Calculated Columns
+- PivotTables
+- PivotCharts
+- KPI Calculations
+- Slicers and Interactive Filters
+- Dashboard Development
+- Business Data Analysis
+
+---
+
+# 📈 Dashboard Preview
+
+## 1. Management Dashboard
+
+The main management dashboard provides an overview of supply chain performance through KPI cards, charts, and interactive filters.
+
+![Management Dashboard](Dashboard_Screenshots/Management_Dashboard.png)
+
+---
+
+## 2. Sales Performance Analysis
+
+Analyzes sales performance across product categories, regions, customer segments, and monthly trends.
+
+![Sales Analysis](Dashboard_Screenshots/Sales_Analysis.png)
+
+---
+
+## 3. Inventory Analysis
+
+Evaluates inventory levels, stock availability, reorder status, inventory value, and days of inventory coverage.
+
+![Inventory Analysis](Dashboard_Screenshots/Inventory_Analysis.png)
+
+---
+
+## 4. Supplier Performance Analysis
+
+Evaluates supplier delivery performance and helps identify suppliers requiring operational attention.
+
+![Supplier Analysis](Dashboard_Screenshots/Supplier_Analysis.png)
+
+---
+
+## 🔍 Key Analysis Performed
+
+### Sales Performance Analysis
+- Sales by product category.
+- Sales by region.
+- Monthly sales trends.
+- Customer segment performance.
+
+### Inventory Analysis
+- Inventory levels by warehouse.
+- Low-stock product identification.
+- Reorder status analysis.
+- Inventory valuation.
+- Days of inventory coverage.
+
+### Supplier Performance Analysis
+- Supplier delivery performance.
+- On-time delivery analysis.
+- Supplier lead-time comparison.
+
+### Warehouse Performance Analysis
+- Warehouse-wise sales performance.
+- Inventory distribution.
+- Regional warehouse comparison.
+
+### Returns Analysis
+- Returns by product category.
+- Return reasons.
+- Return trends.
+
+---
+
+## 💡 Business Insights & Recommendations
+
+The analysis supports management in:
+
+1. Identifying products that require restocking.
+2. Monitoring suppliers with frequent delivery delays.
+3. Optimizing inventory distribution across warehouses.
+4. Identifying high-performing product categories and regions.
+5. Understanding recurring product return reasons.
+6. Improving replenishment planning using demand trends.
+
+---
+
+## 📁 Project Structure
+
+```text
+Supply-Chain-Inventory-Optimization-Analysis/
+│
+├── Excel/
+│   └── Supply_Chain_Analytics_Dashboard.xlsx
+│
+├── Dashboard_Screenshots/
+│   ├── Management_Dashboard.png
+│   ├── Sales_Analysis.png
+│   ├── Inventory_Analysis.png
+│   └── Supplier_Analysis.png
+│
+└── README.md
+```
+
+---
+
+## ⚠️ Dataset Disclaimer
+
+This project uses synthetic data generated for educational and portfolio demonstration purposes. It does not represent the actual operations or performance of any real company.
+
+---
+
+## 🏁 Conclusion
+
+This project demonstrates practical Excel skills in data cleaning, data analysis, business intelligence, and dashboard development.
+
+It showcases how raw supply chain data can be transformed into meaningful insights to support inventory planning, supplier evaluation, and operational decision-making.
+
+---
+
+**Created as a Data Analytics Portfolio Project.**
