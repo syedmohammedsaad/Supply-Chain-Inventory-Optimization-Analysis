@@ -1,3 +1,11 @@
+> **Recruiter quick view**  
+> Sales, profitability, inventory, supplier, warehouse and product-return analysis. Dataset is documented as synthetic.  
+> **Core stack:** Excel · PivotTables · PivotCharts · Dashboards  
+> **Project type:** Portfolio / learning project. See the sections below for dataset provenance, implementation details, setup and limitations.  
+> **Author:** Syed Mohammed Saad · [Portfolio](https://syedmohammedsaad.github.io) · [GitHub](https://github.com/syedmohammedsaad)
+
+---
+
 # 📦 Supply Chain & Inventory Optimization Analytics
 
 ## Project Overview
