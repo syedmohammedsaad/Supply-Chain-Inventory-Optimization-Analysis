@@ -87,6 +87,18 @@ Supply-Chain-Inventory-Optimization-Analysis/
 
 ---
 
+## Getting Started
+
+1. Clone the repository.
+2. Open `Excel/Supply_Chain_Analytics_Dashboard.xlsx` in Microsoft Excel 2021 or a compatible desktop version.
+3. Enable editing and refresh workbook calculations or PivotTables if prompted.
+4. Use the dashboard filters and slicers to explore sales, inventory, warehouse and supplier performance.
+5. Refer to `Dashboard_Screenshots/` for static previews.
+
+This project uses a synthetic/simulated dataset for learning and portfolio demonstration; its results do not describe a real organisation.
+
+---
+
 ## 📈 Analysis Areas
 
 - Sales and Profitability Analysis
